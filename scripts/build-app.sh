@@ -15,9 +15,9 @@ BUILD_FLAGS=()
 if [[ -n "${ZONESNAP_DISABLE_SANDBOX:-}" ]]; then
     BUILD_FLAGS+=(--disable-sandbox)
 fi
-swift build -c release "${BUILD_FLAGS[@]}"
+swift build -c release ${BUILD_FLAGS[@]+"${BUILD_FLAGS[@]}"}
 
-BIN_DIR="$(swift build -c release "${BUILD_FLAGS[@]}" --show-bin-path)"
+BIN_DIR="$(swift build -c release ${BUILD_FLAGS[@]+"${BUILD_FLAGS[@]}"} --show-bin-path)"
 BIN_PATH="$BIN_DIR/$APP_NAME"
 if [[ ! -f "$BIN_PATH" ]]; then
     BIN_PATH="$ROOT_DIR/.build/release/$APP_NAME"
