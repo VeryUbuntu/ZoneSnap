@@ -179,7 +179,7 @@ swift test
 
 ## 路线图 & 参与贡献
 
-`v0.1` 专注于把**单显示器、带鱼屏与多显示器**下的区域规划和窗口记忆体验做到极致稳定。非常欢迎社区提交 Issue 与 PR！详见 [CONTRIBUTING.md](CONTRIBUTING.md)；如需快速了解底层实现、macOS 避坑细节或让 AI 编程助手接管维护，可直接阅读 [AGENTS.md](AGENTS.md)。
+`v0.1` 专注于把**单显示器、多显示器**下的区域规划和窗口记忆体验做到极致稳定。非常欢迎社区提交 Issue 与 PR！详见 [CONTRIBUTING.md](CONTRIBUTING.md)；如需快速了解底层实现、macOS 避坑细节或让 AI 编程助手接管维护，可直接阅读 [AGENTS.md](AGENTS.md)。
 
 欢迎社区共建的方向：
 - [ ] 可选的 macOS 虚拟桌面（Spaces）支持
