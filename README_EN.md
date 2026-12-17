@@ -72,10 +72,12 @@
 1. Download the latest `ZoneSnap.dmg` (or `ZoneSnap.zip`) from [Releases](../../releases).
 2. Drag **`ZoneSnap.app`** into **`/Applications`**.
 3. **First-launch Gatekeeper note (for unsigned open-source builds)**:
-   If macOS warns that the app cannot be verified or appears damaged, remove the quarantine attribute once in Terminal:
-   ```bash
-   xattr -cr /Applications/ZoneSnap.app
-   ```
+   If macOS warns that the app cannot be verified or appears damaged, allow it either way:
+   - **Option A (GUI)**: Double-click ZoneSnap once (it will be blocked), then open **System Settings → Privacy & Security**, scroll to the **Security** section, click **Open Anyway**, authenticate, and confirm **Open**.
+   - **Option B (Terminal)**: Remove the quarantine attribute once:
+     ```bash
+     xattr -cr /Applications/ZoneSnap.app
+     ```
 4. Launch **ZoneSnap** and enable it in **System Settings → Privacy & Security → Accessibility**.
 
 ### Option 2: Build Locally from Source (No Xcode Required)
@@ -142,7 +144,8 @@ ZoneSnap is built with a **100% native, zero-dependency, no-SIP-changes** archit
 - [ ] Custom global hotkey recorder in Settings
 - [ ] Exclusion list editor in Settings
 - [ ] Additional language localizations
-- [ ] Homebrew Cask & automated GitHub Actions releases
+- [x] Automated GitHub Actions releases (live: manual trigger builds DMG + zip and publishes a Release)
+- [ ] Homebrew Cask distribution
 
 ## AI Authorship
 
