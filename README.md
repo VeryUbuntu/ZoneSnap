@@ -139,7 +139,7 @@ ZoneSnap 坚持 **100% 原生、零第三方依赖、免关闭 SIP** 的工程�
 | **构建与打包** | **Swift Package Manager** + Shell | 无需安装完整 Xcode，仅 Command Line Tools 即可编译打包 `.app` |
 | **界面与交互** | **AppKit** + **SwiftUI** | `NSStatusItem` 菜单栏、`NSPanel` 透明点击穿透覆盖层、`NSWindow` 无边框可聚焦编辑器，结合 SwiftUI 声明式界面 |
 | **窗口操控** | **ApplicationServices (`AXUIElement`)** | macOS 辅助功能 API 读取与定位窗口，内置 `Size → Position → Size` 与 `AXEnhancedUserInterface` 兼容处理 |
-| **全局拖拽监测** | **CoreGraphics (`CGEventTap`)** | 被动 `.listenOnly` 事件监听，区分真实窗口拖拽与文本选中/改尺寸，绝不卡顿系统鼠标 |
+| **全局拖拽监测** | **CoreGraphics (`CGEventTap`)** | 被动 `.listenOnly` 事件监听，区分真实窗口拖拽与文本选中/改尺寸，不卡顿系统鼠标 |
 | **全局快捷键** | **Carbon (`RegisterEventHotKey`)** | 系统级全局热键注册，无需额外「输入监控」权限 |
 | **多屏拓扑感知** | **CoreGraphics Display Services** | 通过 `CGDisplayCreateUUIDFromDisplayID` 生成稳定显示器硬件指纹，自动切换单屏/多屏配置 |
 | **自启与进程监听** | **ServiceManagement (`SMAppService`)** + **NSWorkspace** | 原生开机自启管理，监听应用启动实现预留空位自动归位 |
