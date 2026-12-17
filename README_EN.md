@@ -144,6 +144,10 @@ ZoneSnap is built with a **100% native, zero-dependency, no-SIP-changes** archit
 - [ ] Additional language localizations
 - [ ] Homebrew Cask & automated GitHub Actions releases
 
+## AI Authorship
+
+The code in this project was written by AI, with the maintainer responsible for requirements, testing, and releases. The software is provided "AS IS" under the MIT License, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. Use of this software is at your own risk.
+
 ## License
 
 MIT License — see [LICENSE](LICENSE).
