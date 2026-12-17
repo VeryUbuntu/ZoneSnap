@@ -92,7 +92,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/<your-username>/ZoneSnap.git
+git clone https://github.com/VeryUbuntu/ZoneSnap.git
 cd ZoneSnap
 
 # 2. 编译并打包生成 dist/ZoneSnap.app

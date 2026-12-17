@@ -83,7 +83,7 @@
 Requires only macOS **Command Line Tools** (Swift 5.10+):
 
 ```bash
-git clone https://github.com/<your-username>/ZoneSnap.git
+git clone https://github.com/VeryUbuntu/ZoneSnap.git
 cd ZoneSnap
 
 chmod +x scripts/build-app.sh
